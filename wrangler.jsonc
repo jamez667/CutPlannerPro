@@ -2,6 +2,9 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "cutplannerpro",
   "compatibility_date": "2026-11-29",
+  "routes": [
+    { "pattern": "cutplannerpro.jcnash.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./build",
     "not_found_handling": "single-page-application"
