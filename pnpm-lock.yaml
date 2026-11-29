@@ -88,7 +88,7 @@ importers:
         specifier: ^4.15.1
         version: 4.15.2(webpack-cli@5.1.4)(webpack@5.99.8)
       wrangler:
-        specifier: 4.169.1
+        specifier: ^4.169.1
         version: 4.169.1
 
 packages:
@@ -11375,7 +11375,7 @@ snapshots:
       jest-util: 27.5.1
       natural-compare: 1.4.0
       pretty-format: 27.5.1
-      semver: 7.7.1
+      semver: 7.8.6
     transitivePeerDependencies:
       - supports-color
 
@@ -11669,7 +11669,7 @@ snapshots:
 
   make-dir@4.0.0:
     dependencies:
-      semver: 7.7.1
+      semver: 7.8.6
 
   makeerror@1.0.12:
     dependencies:
