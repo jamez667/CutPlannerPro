@@ -2,9 +2,11 @@
   "name": "cut-planner-pro",
   "version": "1.0.0",
   "description": "A cutting plan optimizer for woodworking and panel cutting",
-  "private": true,  "engines": {
+  "private": true,
+  "engines": {
     "node": "22.x"
-  },  "dependencies": {
+  },
+  "dependencies": {
     "@emotion/react": "^11.11.1",
     "@emotion/styled": "^11.11.0",
     "@mui/icons-material": "^7.1.0",
@@ -22,13 +24,16 @@
     "serve": "^14.2.1",
     "typescript": "^4.9.5",
     "web-vitals": "^2.1.4"
-  },"scripts": {
+  },
+  "scripts": {
     "start": "serve -s build -l $PORT",
     "dev": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },"browserslist": {
+    "eject": "react-scripts eject",
+    "deploy": "pnpm build && wrangler deploy"
+  },
+  "browserslist": {
     "production": [
       ">0.2%",
       "not dead",
@@ -42,16 +47,18 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",  "devDependencies": {
+  "license": "ISC",
+  "devDependencies": {
     "@types/jest": "^29.5.4",
     "@types/react": "^19.1",
     "@types/react-dom": "^19.1",
     "eslint": "^8.57.0",
+    "html-webpack-plugin": "^5.5.3",
+    "ts-loader": "^9.5.1",
     "webpack": "^5.89.0",
     "webpack-cli": "^5.1.4",
     "webpack-dev-server": "^4.15.1",
-    "html-webpack-plugin": "^5.5.3",
-    "ts-loader": "^9.5.1"
+    "wrangler": "^4.169.1"
   },
   "packageManager": "pnpm@10.11.0"
 }
